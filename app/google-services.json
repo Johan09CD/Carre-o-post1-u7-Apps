@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "598929569899",
+    "project_id": "notifyme-dfd58",
+    "storage_bucket": "notifyme-dfd58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598929569899:android:fa4dcc96a7333cba38592e",
+        "android_client_info": {
+          "package_name": "com.udes.notifyme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh0VslGFKN8n7_5hQOblKsCpdioOV_7zU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
